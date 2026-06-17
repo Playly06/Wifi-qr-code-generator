@@ -11,6 +11,3 @@ If you have no idea what is this about, follow these steps:
 5-Scroll down until you see "security type"
 5.a-if you see WPA2 or WP3-Personnal,then select "WPA" on the app
 5.b-if there is no password in your wifi then select "nopass" on the app
-
-Library used:
-pip install wifi_qrcode_generator
