@@ -1,0 +1,16 @@
+Hi.
+This app generates a qr code that you can share or print so you can connect persons to your wifi without having
+to type the password every time
+
+This is a guide if you struggle for the security type:
+If you have no idea what is this about, follow these steps:
+1-Go to settings
+2-Go to Network and Internet
+3-Go to Wifi
+4-Click to your wifi
+5-Scroll down until you see "security type"
+5.a-if you see WPA2 or WP3-Personnal,then select "WPA" on the app
+5.b-if there is no password in your wifi then select "nopass" on the app
+
+Library used:
+pip install wifi_qrcode_generator
